@@ -1,0 +1,13 @@
+{
+  "id": "220-dark-blue",
+  "title": "220x132 dark blue",
+  "size": "220x132",
+  "logoArea": "190x102",
+  "type": "dark",
+  "background": "blue",
+  "sample": "prosieben.png",
+  "files": 11708,
+  "updated": "2026-12-26T11:27:22Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
